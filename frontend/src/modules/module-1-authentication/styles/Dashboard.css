@@ -1,0 +1,48 @@
+.dashboard-page {
+  min-height: 100dvh;
+  background-color: var(--bg-base);
+}
+
+.dashboard-content {
+  max-width: var(--container-xl);
+  margin-inline: auto;
+  padding: var(--space-10) var(--space-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+}
+
+.dashboard-welcome-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-3);
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-2xl);
+  box-shadow: var(--shadow-md);
+  padding: var(--space-8);
+}
+
+.dashboard-welcome-icon {
+  font-size: var(--text-3xl);
+  color: var(--primary-500);
+  padding: var(--space-3);
+  background-color: var(--primary-100);
+  border-radius: var(--radius-full);
+}
+
+.dashboard-welcome-title {
+  font-size: var(--text-2xl);
+}
+
+.dashboard-welcome-text {
+  font-size: var(--text-base);
+  color: var(--text-secondary);
+}
+
+@media (max-width: 640px) {
+  .dashboard-content {
+    padding: var(--space-8) var(--space-5);
+  }
+}

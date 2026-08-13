@@ -1,0 +1,164 @@
+Module 3: Profile Management
+Access
+
+Available for:
+
+Employee
+CompanyAdmin
+SubAdmin
+SuperAdmin
+3.1 Basic Profile
+
+User can edit:
+
+Profile Picture
+Cover Image
+Full Name
+Bio
+Email Address (requires email verification if changed)
+3.2 Education
+
+User can add multiple education records.
+
+Fields:
+
+School
+College
+University
+Degree
+Field of Study
+Start Date
+End Date
+
+Education section may be skipped.
+
+3.3 Work Experience
+
+User can add multiple work experiences.
+
+Fields:
+
+Company Name
+Position
+Employment Type
+Start Date
+End Date
+Currently Working
+Description
+3.4 Skills
+
+Users can add multiple skills.
+
+Examples:
+
+Laravel
+React
+Flutter
+Java
+Python
+UI/UX
+DevOps
+3.5 Certificates
+
+Users can upload certificates.
+
+Fields:
+
+Certificate Title
+Issuing Organization
+Issue Date
+Certificate Image or PDF
+3.6 Projects
+
+Users can create project portfolios.
+
+Fields:
+
+Project Title
+Description
+GitHub Repository Link (Optional)
+Live Demo / Deployment Link (Optional)
+Project Images (Optional)
+Technologies Used
+
+Users can add multiple projects.
+
+3.7 Services
+
+Users can advertise professional services.
+
+Fields:
+
+Service Title
+Description
+Pricing (Optional)
+Technologies
+Contact Information
+
+Examples:
+
+Web Development
+Mobile App Development
+UI/UX Design
+AI Solutions
+3.8 CompanyAdmin Upgrade
+
+Every newly registered user is assigned the Employee role by default.
+
+An Employee can upgrade to CompanyAdmin.
+
+Flow
+Employee
+
+↓
+
+Upgrade to CompanyAdmin
+
+↓
+
+Provide Company Information
+
+↓
+
+Role Updated
+Required Company Information
+Company Name
+Company Logo (Optional)
+Company Description
+Website (Optional)
+Company Address (Optional)
+
+After successful submission, the user's role becomes CompanyAdmin.
+
+3.9 Profile Visibility
+
+Users can:
+
+View their profile.
+Edit their profile.
+Upload profile and cover images.
+Update information at any time.
+Role Permission Matrix
+Feature	SuperAdmin	SubAdmin	CompanyAdmin	Employee
+Register	✓	✓	✓	✓
+Login	✓	✓	✓	✓
+Manage Own Profile	✓	✓	✓	✓
+Upload Profile Image	✓	✓	✓	✓
+Upload Cover Image	✓	✓	✓	✓
+Add Education	✓	✓	✓	✓
+Add Experience	✓	✓	✓	✓
+Add Skills	✓	✓	✓	✓
+Add Certificates	✓	✓	✓	✓
+Add Projects	✓	✓	✓	✓
+Post Services	✓	✓	✓	✓
+Upgrade to CompanyAdmin	✗	✗	Already CompanyAdmin	✓
+Search Users	✓	✗	✗	✗
+Promote Employee to SubAdmin	✓	✗	✗	✗
+Demote SubAdmin to Employee	✓	✗	✗	✗
+Activate/Deactivate Users	✓	✗	✗	✗
+Delete Users	✓	✗	✗	✗
+Post Global Announcements	✓	✗	✗	✗
+Send Direct Messages to Users	✓	✗	✗	✗
+View User Activity Logs	✓	✗	✗	✗
+
+This specification defines the Authentication, User Management, and Profile Management modules with secure Gmail-based account verification, role-based access control, and comprehensive profile management features.

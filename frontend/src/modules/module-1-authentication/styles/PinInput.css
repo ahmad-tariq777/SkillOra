@@ -1,0 +1,43 @@
+.pin-input-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
+}
+
+.pin-input-box {
+  width: 3rem;
+  height: 3.25rem;
+  text-align: center;
+  font-size: var(--text-xl);
+  font-weight: 700;
+  font-family: var(--font-sans);
+  color: var(--text-primary);
+  background-color: #FFFFFF;
+  border: 1.5px solid var(--border-default);
+  border-radius: var(--radius-md);
+  transition: all var(--transition-fast);
+}
+
+.pin-input-box:hover {
+  border-color: var(--border-strong);
+}
+
+.pin-input-box:focus {
+  outline: none;
+  border-color: var(--primary-400);
+  box-shadow: var(--ring-primary);
+}
+
+.pin-input-box-filled {
+  border-color: var(--primary-500);
+  background-color: var(--primary-50);
+}
+
+@media (max-width: 420px) {
+  .pin-input-box {
+    width: 2.5rem;
+    height: 2.75rem;
+    font-size: var(--text-lg);
+  }
+}

@@ -1,0 +1,21 @@
+.loader-fullscreen {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100dvh;
+  width: 100%;
+  background-color: var(--bg-base);
+}
+
+.loader-inline {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-6);
+}
+
+.loader-spin-icon {
+  font-size: var(--text-3xl);
+  color: var(--primary-500);
+  animation: spin 0.7s linear infinite;
+}

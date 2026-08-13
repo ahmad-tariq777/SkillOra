@@ -1,0 +1,103 @@
+Module 2: User Management
+Access
+
+Only SuperAdmin has access to this module.
+
+2.1 Search Users
+
+SuperAdmin can search users using:
+
+Username
+Full Name
+Email Address
+Filters
+Employee
+CompanyAdmin
+SubAdmin
+Active
+Inactive
+2.2 View User Details
+
+SuperAdmin can view:
+
+Full Name
+Username
+Email Address
+Current Role
+Registration Date
+Status
+Last Login
+2.3 Role Management
+
+Initially every registered user becomes an Employee.
+
+SuperAdmin can:
+
+Promote Employee → SubAdmin
+Demote SubAdmin → Employee
+
+CompanyAdmin role is self-selected by the user and is not assigned by SuperAdmin through this workflow.
+
+2.4 Activate / Deactivate User
+
+SuperAdmin can:
+
+Activate account
+Deactivate account
+
+Deactivated users cannot log in.
+
+2.5 Delete User
+
+SuperAdmin can permanently delete user accounts.
+
+Restrictions
+Cannot delete the SuperAdmin account.
+Confirmation is required before deletion.
+2.6 User Status
+
+Available statuses:
+
+Active
+Inactive
+Suspended (optional)
+2.7 Announcements
+
+SuperAdmin can create announcements.
+
+Announcement may contain:
+
+Title
+Description
+Image (optional)
+Visibility
+All users
+
+Examples:
+
+New Feature Release
+Maintenance Notice
+Company News
+2.8 Direct User Communication
+
+SuperAdmin can send messages directly to:
+
+Individual users
+Multiple users
+
+Messages may include:
+
+Text
+Image attachment
+
+Users receive in-system notifications.
+
+2.9 Activity Logs
+
+The system records:
+
+Login history
+Role changes
+Account activation/deactivation
+User deletion
+Announcements posted

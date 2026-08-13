@@ -1,0 +1,152 @@
+Module 1: Authentication
+1.1 User Roles
+
+The system shall support the following roles:
+
+SuperAdmin
+SubAdmin
+CompanyAdmin
+Employee (Default Role)
+1.2 SuperAdmin Account
+A default SuperAdmin account shall be created automatically when the application is deployed for the first time.
+SuperAdmin credentials shall not be hardcoded in plain text.
+The default password shall be securely hashed.
+Credentials shall be stored securely using environment variables or encrypted configuration.
+The SuperAdmin account cannot be deleted.
+The SuperAdmin can reset its own password.
+1.3 User Registration
+
+The registration process shall include the following fields.
+
+Required Information
+Full Name
+Unique Username
+Email Address (Gmail)
+Password
+Username Validation
+Username must be unique.
+If the username already exists:
+Display an appropriate error message.
+Suggest available similar usernames.
+
+Example
+
+Username: ahmad
+
+Already Taken
+
+Suggestions:
+ahmad01
+ahmad123
+realahmad
+Email Address
+User must provide a valid Gmail address.
+Email address must be unique.
+Validate the email format before registration.
+
+Example
+
+ahmad@gmail.com
+john.doe@gmail.com
+Password
+
+User may either:
+
+Create their own password
+
+OR
+
+Click Generate Strong Password
+
+Password Requirements
+
+Minimum 8 characters
+At least one uppercase letter
+At least one lowercase letter
+At least one number
+At least one special character
+
+Example
+
+M@rk2026!
+1.4 Email Verification (PIN Code)
+
+After registration, the system sends a verification PIN code to the user's Gmail address.
+
+Flow
+Register
+
+↓
+
+Enter Gmail Address
+
+↓
+
+Receive Verification PIN via Email
+
+↓
+
+Enter PIN Code
+
+↓
+
+Verify
+
+↓
+
+Account Activated
+Verification Features
+PIN expires after a configurable time (e.g., 5 minutes).
+Resend PIN option.
+Maximum retry attempts.
+Invalid PIN displays an appropriate error message.
+Only verified accounts can access the system.
+1.5 Login
+
+Users log in using:
+
+Username
+Password
+
+System shall:
+
+Validate credentials.
+Allow only verified accounts.
+Redirect users according to their roles.
+
+Examples
+
+Employee → Employee Dashboard
+CompanyAdmin → Company Dashboard
+SubAdmin → Admin Dashboard
+SuperAdmin → SuperAdmin Dashboard
+1.6 Forgot Password
+
+User enters:
+
+Username
+
+OR
+
+Gmail Address
+
+System sends a verification PIN to the registered Gmail account.
+
+After successful verification:
+
+User creates a new password.
+1.7 Session Management
+
+The system shall provide:
+
+Secure authentication tokens
+Logout functionality
+Automatic session timeout
+Remember Me option (optional)
+1.8 Security Requirements
+Passwords stored using secure hashing (BCrypt or Argon2).
+Email verification PINs stored securely with expiry.
+HTTPS enforced.
+Rate limiting on login attempts.
+Protection against brute-force attacks.
+Audit logs for authentication activities.
